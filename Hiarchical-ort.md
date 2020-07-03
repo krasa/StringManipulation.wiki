@@ -1,3 +1,5 @@
+_- an option for `Sort Lines` action_
+
 Sorts this:
 ```
 - a2
