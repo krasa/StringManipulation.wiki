@@ -1,6 +1,6 @@
 _- an option for `Sort Lines` action_
 
-Sorts this:
+Input:
 ```
 - a2
     -a2 b3
@@ -22,7 +22,7 @@ Sorts this:
         -a1 b1 c5
 ```
 
-into:
+Hierarchical sort output:
 
 ```
 - a1
@@ -67,7 +67,7 @@ or with `Group by level and blank lines` enabled:
 ```
 
 
-_Normal sort would make:_
+_Normal sort output:_
 ```
 - a1
     - a2
