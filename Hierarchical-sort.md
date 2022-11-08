@@ -22,7 +22,7 @@ Input:
         -a1 b1 c5
 ```
 
-Hierarchical sort output:
+:heavy_check_mark:Hierarchical sort output:
 
 ```
 - a1
@@ -44,7 +44,7 @@ Hierarchical sort output:
     -a2 b3
 ```
 
-or with `Group by level and blank lines` enabled:
+:heavy_check_mark:or with `Group by level and blank lines` enabled:
 ```
 - a1
     -a1 b1
@@ -67,7 +67,7 @@ or with `Group by level and blank lines` enabled:
 ```
 
 
-_Normal sort output:_
+_:x:Normal sort output:_
 ```
 - a1
     - a2
